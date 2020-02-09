@@ -1,0 +1,1 @@
+You can install chajr in an advanced way
