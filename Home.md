@@ -1,2 +1,1 @@
-Welcome to the chajr wiki!
-Be sure to check out the documentation
+Welcome to the chajr wiki! Select a page to the right
