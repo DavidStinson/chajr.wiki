@@ -60,8 +60,8 @@ chajr can also build the file structure for a Node/Express/MongoDB app if the -n
         |---📄package.json (NEW!)
         |
         |---📄README.md (NEW!)
-    	|     (Includes the name of your project as a header and the 
-    	|      current date as a h4 subhead.)
+        |     (Includes the name of your project as a header and the 
+        |      current date as a h4 subhead.)
         |
         |---📄server.js (NEW!)
 
@@ -75,7 +75,7 @@ The contents of the templates can be modified, and are typically found in the `/
 
 If following a typical Model-View-Controller style, the following search-and-replace functions can be carried out to replace every tktk in the project and have a fully customized and standardized application within minutes.
 
-In VS code conduct a workspace wide search and replace (you can access this using `Command`+`Shift`+`H` in macOS or `Ctrl`+`Shift`+`H` on Windows) in this *exact* order:
+In VS Code conduct a workspace wide search and replace (you can access this using `Command`+`Shift`+`H` in macOS or `Ctrl`+`Shift`+`H` on Windows) in this *exact* order:
 
 **It is *extremely important* to ensure Match Case is *on* and that Match Whole Word is *off* when doing these searches! Not following this instruction will result in a broken app.**
 
