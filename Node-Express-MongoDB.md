@@ -1,4 +1,4 @@
-chajr can also build the file structure for a Node/Express/MongoDB app if the -n option is used. This suppresses chajr's normal functionality, and instead makes a file structure that looks like this:
+chajr can also build the file structure for a Node/Express/MongoDB MVC app if the -n option is used. This suppresses chajr's normal functionality, and instead makes a file structure that looks like this:
 
     You, in your terminal:
     
@@ -73,16 +73,16 @@ The contents of the templates can be modified, and are typically found in the `/
 
 ## What's up with all the tktk?
 
-If following a typical Model-View-Controller style, the following search-and-replace functions can be carried out to replace every tktk in the project and have a fully customized and standardized application within minutes.
+Tktk makes it so the following search-and-replace functions can be carried out to replace every tktk in the project and have a fully customized application within minutes.
 
-In VS Code conduct a workspace wide search and replace (you can access this using `Command`+`Shift`+`H` in macOS or `Ctrl`+`Shift`+`H` on Windows) in this *exact* order:
+In VS Code conduct a workspace wide search and replace (`Command`+`Shift`+`H` in macOS or `Ctrl`+`Shift`+`H` on Windows and Linux) in this *exact* order:
 
 **It is *extremely important* to ensure Match Case is *on* and that Match Whole Word is *off* when doing these searches! Not following this instruction will result in a broken app.**
 
-1. Search for tktks. Replace these with a plural-all-lowercase word. For example: ducks.
-2. Search for tktk. Replace these with a singular-all-lowercase word. For example: duck.
-3. Search for Tktk. Replace these with a singular word starting with an uppercase letter. For example: Duck
-4. Change your filenames in a the same fashion. 
-5. Done!
-
-Why tktk? It's journalism lingo for something that needs to be replaced before going to publication. It isn't an acronym for anything and since it doesn't occur in English words it's easy to search for in a document and replace - exactly its intended use here.
+1. Ensure you have a working app by starting a node server. If all pages are accessible (`localhost:3000/`, `localhost:3000/users`, `localhost:3000/tktks`) then proceed (maybe make a git commit first!)
+2. Search for tktks. Replace these with a plural-all-lowercase word. For example: ducks.
+3. Search for tktk. Replace these with a singular-all-lowercase word. For example: duck.
+4. Search for Tktk. Replace these with a singular word starting with an uppercase letter. For example: Duck
+5. Change your filenames and directory names in a the same fashion. 
+6. Ensure all pages are accessible and displaying properly. If there are issues, and you have a recent git commit it's a good idea to just run git stash and start over.
+7. Done!
