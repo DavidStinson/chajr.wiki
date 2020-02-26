@@ -51,6 +51,8 @@ chajr can also build the file structure for a Node/Express/MongoDB MVC app if th
         |   |    \
         |   |     📄index.ejs(NEW!)
         |   |
+        |   |---📁partials (NEW!)
+        |   |
         |   |---📄error.ejs (NEW!)
         |   |
         |   |---📄index.ejs (NEW!)
