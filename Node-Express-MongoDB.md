@@ -84,7 +84,8 @@ In VS Code conduct a workspace wide search and replace (`Command`+`Shift`+`H` in
 1. Ensure you have a working app by starting a node server. If all pages are accessible (`localhost:3000/`, `localhost:3000/users`, `localhost:3000/tktks`) then proceed (maybe make a git commit first!)
 2. Search for tktks. Replace these with a plural-all-lowercase word. For example: ducks.
 3. Search for tktk. Replace these with a singular-all-lowercase word. For example: duck.
-4. Search for Tktk. Replace these with a singular word starting with an uppercase letter. For example: Duck
-5. Change your filenames and directory names in a the same fashion. 
-6. Ensure all pages are accessible and displaying properly. If there are issues, and you have a recent git commit it's a good idea to just run git stash and start over.
-7. Done!
+4. Search for Tktks. Replace these with a plural-all-lowercase word. For example: Ducks. 
+5. Search for Tktk. Replace these with a singular word starting with an uppercase letter. For example: Duck.
+6. Change your filenames and directory names in a the same fashion. 
+7. Ensure all pages are accessible and displaying properly. If there are issues, and you have a recent git commit it's a good idea to just run git stash and start over.
+8. Done!
