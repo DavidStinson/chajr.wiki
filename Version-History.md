@@ -1,4 +1,4 @@
-### Version 1.1.4 - 2020/02/25"
+### Version 1.1.4 - 2020/02/25
 
 New in this version:"
 
@@ -10,7 +10,7 @@ Give feedback on this version at:
 
 https://github.com/DavidStinson/chajr/issues
 
-### Version 1.1.3 - 2020/02/24"
+### Version 1.1.3 - 2020/02/24
 
 New in this version:"
 
