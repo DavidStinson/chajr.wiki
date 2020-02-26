@@ -1,4 +1,4 @@
-### Version 1.1.3"
+### Version 1.1.4 - 2020/02/25"
 
 New in this version:"
 
@@ -10,11 +10,19 @@ Give feedback on this version at:
 
 https://github.com/DavidStinson/chajr/issues
 
+### Version 1.1.3 - 2020/02/24"
+
+New in this version:"
+
+ - Fix for erroneous mkdir directory being created in 
+
+    working directory
+
 ### V1.1.2 - 2020/02/24
 
 New in this version:
 
-- Add partials folver in view
+- Add partials folder in view directory
 
 ### V1.1.1 - 2020/02/24
 
