@@ -1,6 +1,6 @@
 ### Version 1.1.4 - 2020/02/25
 
-New in this version:"
+New in this version:
 
  - Fix for erroneous mkdir directory being created in 
 
@@ -12,7 +12,7 @@ https://github.com/DavidStinson/chajr/issues
 
 ### Version 1.1.3 - 2020/02/24
 
-New in this version:"
+New in this version:
 
  - Fix for erroneous mkdir directory being created in 
 
